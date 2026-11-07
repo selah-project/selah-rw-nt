@@ -1,0 +1,395 @@
+{:lang :rw,
+ :book :romans,
+ :chapter 10,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "1943759840a3e46c31c41a3bb84cc11618092ec5d4f644250fb514acddb8380a"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z",
+  15 "2026-10-10T18:48:31.672440508Z",
+  16 "2026-10-10T18:48:31.672440508Z",
+  17 "2026-10-10T18:48:31.672440508Z",
+  18 "2026-10-10T18:48:31.672440508Z",
+  19 "2026-10-10T18:48:31.672440508Z",
+  20 "2026-10-10T18:48:31.672440508Z",
+  21 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Ἀδελφοί," "abavandimwe"]
+   ["ἡ" "[ingingo]"]
+   ["μὲν" "mu by'ukuri"]
+   ["εὐδοκία" "umunezero"]
+   ["τῆς" "[ingingo]"]
+   ["ἐμῆς" "wanjye"]
+   ["καρδίας" "umutima"]
+   ["καὶ" "na"]
+   ["ἡ" "[ingingo]"]
+   ["δέησις" "isabwe"]
+   ["πρὸς" "kuri"]
+   ["τὸν" "[ingingo]"]
+   ["θεὸν" "Imana"]
+   ["ὑπὲρ" "kubera"]
+   ["αὐτῶν" "bo"]
+   ["εἰς" "ku"]
+   ["σωτηρίαν." "ubukira"]],
+  2
+  [["μαρτυρῶ" "ndahamya"]
+   ["γὰρ" "kuko"]
+   ["αὐτοῖς" "bo"]
+   ["ὅτι" "ko"]
+   ["ζῆλον" "umurava"]
+   ["θεοῦ" "ya Imana"]
+   ["ἔχουσιν," "bifite"]
+   ["ἀλλ'" "ariko"]
+   ["οὐ" "nti"]
+   ["κατ'" "uko"]
+   ["ἐπίγνωσιν·" "ubumenyi"]],
+  3
+  [["ἀγνοοῦντες" "batazi"]
+   ["γὰρ" "kuko"]
+   ["τὴν" "[ingingo]"]
+   ["τοῦ" "[ingingo]"]
+   ["θεοῦ" "ya Imana"]
+   ["δικαιοσύνην," "ubutungane"]
+   ["καὶ" "na"]
+   ["τὴν" "[ingingo]"]
+   ["ἰδίαν" "ubwabo"]
+   ["δικαιοσύνην" "ubutungane"]
+   ["ζητοῦντες" "barondera"]
+   ["στῆσαι," "gushyiraho"]
+   ["τῇ" "[ingingo]"]
+   ["δικαιοσύνῃ" "ubutungane"]
+   ["τοῦ" "[ingingo]"]
+   ["θεοῦ" "ya Imana"]
+   ["οὐχ" "nti"]
+   ["ὑπετάγησαν·" "barumviwe"]],
+  4
+  [["τέλος" "iherezo"]
+   ["γὰρ" "kuko"]
+   ["νόμου" "ry'amategeko"]
+   ["Χριστὸς" "Kristo"]
+   ["εἰς" "ku"]
+   ["δικαιοσύνην" "ubutungane"]
+   ["παντὶ" "buri wese"]
+   ["τῷ" "[ingingo]"]
+   ["πιστεύοντι." "ukemera"]],
+  5
+  [["Μωϋσῆς" "Moshe"]
+   ["γὰρ" "kuko"]
+   ["γράφει" "yandika"]
+   ["ὅτι" "ko"]
+   ["τὴν" "[ingingo]"]
+   ["δικαιοσύνην" "ubutungane"]
+   ["τὴν" "[ingingo]"]
+   ["ἐκ" "bivuye"]
+   ["νόμου" "mategeko"]
+   ["ὁ" "[ingingo]"]
+   ["ποιήσας" "ukora"]
+   ["ἄνθρωπος" "umuntu"]
+   ["ζήσεται" "azabaho"]
+   ["ἐν" "mu"]
+   ["αὐτῇ." "iyo"]],
+  6
+  [["ἡ" "[ingingo]"]
+   ["δὲ" "ho"]
+   ["ἐκ" "ivuye"]
+   ["πίστεως" "kwizera"]
+   ["δικαιοσύνη" "ubutungane"]
+   ["οὕτως" "uko"]
+   ["λέγει," "iravuga"]
+   ["μὴ" "nta"]
+   ["εἴπῃς" "uvuge"]
+   ["ἐν" "mu"]
+   ["τῇ" "[ingingo]"]
+   ["καρδίᾳ" "umutima"]
+   ["σου," "wawe"]
+   ["τίς" "nde"]
+   ["ἀναβήσεται" "azazamuka"]
+   ["εἰς" "mu"]
+   ["τὸν" "[ingingo]"]
+   ["οὐρανόν;" "ijuru"]
+   ["τοῦτ'" "ibi"]
+   ["ἔστιν" "ni"]
+   ["Χριστὸν" "Kristo"]
+   ["καταγαγεῖν·" "kumanura"]],
+  7
+  [["ἤ," "cyangwa"]
+   ["τίς" "nde"]
+   ["καταβήσεται" "azamanura"]
+   ["εἰς" "mu"]
+   ["τὴν" "[ingingo]"]
+   ["ἄβυσσον;" "ibyansi"]
+   ["τοῦτ'" "ibi"]
+   ["ἔστιν" "ni"]
+   ["Χριστὸν" "Kristo"]
+   ["ἐκ" "uvuye"]
+   ["νεκρῶν" "abapfuye"]
+   ["ἀναγαγεῖν." "kuzamura"]],
+  8
+  [["ἀλλὰ" "ahubwo"]
+   ["τί" "iki"]
+   ["λέγει;" "iravuga"]
+   ["ἐγγύς" "hafi"]
+   ["σου" "wawe"]
+   ["τὸ" "[ingingo]"]
+   ["ῥῆμά" "ijambo"]
+   ["ἐστιν," "ni"]
+   ["ἐν" "mu"]
+   ["τῷ" "[ingingo]"]
+   ["στόματί" "kanwa"]
+   ["σου" "wawe"]
+   ["καὶ" "na"]
+   ["ἐν" "mu"]
+   ["τῇ" "[ingingo]"]
+   ["καρδίᾳ" "umutima"]
+   ["σου·" "wawe"]
+   ["τοῦτ'" "ibi"]
+   ["ἔστιν" "ni"]
+   ["τὸ" "[ingingo]"]
+   ["ῥῆμα" "ijambo"]
+   ["τῆς" "[ingingo]"]
+   ["πίστεως" "kwizera"]
+   ["ὃ" "icyo"]
+   ["κηρύσσομεν." "turabwiriza"]],
+  9
+  [["ὅτι" "ko"]
+   ["ἐὰν" "niba"]
+   ["ὁμολογήσῃς" "wemera"]
+   ["ἐν" "mu"]
+   ["τῷ" "[ingingo]"]
+   ["στόματί" "kanwa"]
+   ["σου" "kawe"]
+   ["κύριον" "Umwami"]
+   ["Ἰησοῦν," "Yesu"]
+   ["καὶ" "kandi"]
+   ["πιστεύσῃς" "ukizera"]
+   ["ἐν" "mu"]
+   ["τῇ" "[ingingo]"]
+   ["καρδίᾳ" "umutima"]
+   ["σου" "wawe"]
+   ["ὅτι" "ko"]
+   ["ὁ" "[ingingo]"]
+   ["θεὸς" "Imana"]
+   ["αὐτὸν" "we"]
+   ["ἤγειρεν" "yazuye"]
+   ["ἐκ" "mu"]
+   ["νεκρῶν," "abapfuye"]
+   ["σωθήσῃ·" "uzakizwa"]],
+  10
+  [["καρδίᾳ" "umutima"]
+   ["γὰρ" "kuko"]
+   ["πιστεύεται" "kirizwa"]
+   ["εἰς" "mu"]
+   ["δικαιοσύνην," "ubutungane"]
+   ["στόματι" "akanwa"]
+   ["δὲ" "ariko"]
+   ["ὁμολογεῖται" "kimenyekwa"]
+   ["εἰς" "mu"]
+   ["σωτηρίαν." "ubukiro"]],
+  11
+  [["λέγει" "avuga"]
+   ["γὰρ" "kuko"]
+   ["ἡ" "[ingingo]"]
+   ["γραφή," "ibyanditswe"]
+   ["πᾶς" "wese"]
+   ["ὁ" "[ingingo]"]
+   ["πιστεύων" "ukizera"]
+   ["ἐπ'" "ku"]
+   ["αὐτῷ" "we"]
+   ["οὐ" "nta"]
+   ["καταισχυνθήσεται." "azarushwa n'isoni"]],
+  12
+  [["οὐ" "nta"]
+   ["γάρ" "kuko"]
+   ["ἐστιν" "ihari"]
+   ["διαστολὴ" "itandukaniro"]
+   ["Ἰουδαίου" "Umuyudaya"]
+   ["τε" "na"]
+   ["καὶ" "kandi"]
+   ["Ἕλληνος," "Umunyagereki"]
+   ["ὁ" "[ingingo]"]
+   ["γὰρ" "kuko"]
+   ["αὐτὸς" "ubwe"]
+   ["κύριος" "Umwami"]
+   ["πάντων," "byose"]
+   ["πλουτῶν" "unezekanya"]
+   ["εἰς" "ku"]
+   ["πάντας" "bose"]
+   ["τοὺς" "[ingingo]"]
+   ["ἐπικαλουμένους" "bamusaba"]
+   ["αὐτόν·" "we"]],
+  13
+  [["πᾶς" "wese"]
+   ["γὰρ" "kuko"]
+   ["ὃς" "uwo"]
+   ["ἂν" "rwose"]
+   ["ἐπικαλέσηται" "asaba"]
+   ["τὸ" "[ingingo]"]
+   ["ὄνομα" "izina"]
+   ["κυρίου" "ry'Umwami"]
+   ["σωθήσεται." "azakizwa"]],
+  14
+  [["πῶς" "bate"]
+   ["οὖν" "rero"]
+   ["ἐπικαλέσωνται" "basaba"]
+   ["εἰς" "ku"]
+   ["ὃν" "uwo"]
+   ["οὐκ" "nta"]
+   ["ἐπίστευσαν;" "bemeye"]
+   ["πῶς" "bate"]
+   ["δὲ" "ariko"]
+   ["πιστεύσωσιν" "bemere"]
+   ["οὗ" "uwo"]
+   ["οὐκ" "nta"]
+   ["ἤκουσαν;" "bumvise"]
+   ["πῶς" "bate"]
+   ["δὲ" "ariko"]
+   ["ἀκούσονται" "bazumva"]
+   ["χωρὶς" "ata"]
+   ["κηρύσσοντος;" "utangaza"]],
+  15
+  [["πῶς" "bate"]
+   ["δὲ" "ariko"]
+   ["κηρύξωσιν" "batangaze"]
+   ["ἐὰν" "niba"]
+   ["μὴ" "nta"]
+   ["ἀποσταλῶσιν;" "batumwe"]
+   ["καθὼς" "uko"]
+   ["γέγραπται," "byanditswe"]
+   ["ὡς" "nka"]
+   ["ὡραῖοι" "beza"]
+   ["οἱ" "[ingingo]"]
+   ["πόδες" "amaguru"]
+   ["τῶν" "[ingingo]"]
+   ["εὐαγγελιζομένων" "abamenyesha"]
+   ["τὰ" "[ingingo]"]
+   ["ἀγαθά." "ibyiza"]],
+  16
+  [["Ἀλλ'" "Ariko"]
+   ["οὐ" "nta"]
+   ["πάντες" "bose"]
+   ["ὑπήκουσαν" "bumvise"]
+   ["τῷ" "[ingingo]"]
+   ["εὐαγγελίῳ·" "inkuru nziza"]
+   ["Ἠσαΐας" "Yesaya"]
+   ["γὰρ" "kuko"]
+   ["λέγει," "avuga"]
+   ["κύριε," "Nyagasani"]
+   ["τίς" "nde"]
+   ["ἐπίστευσεν" "yemeye"]
+   ["τῇ" "[ingingo]"]
+   ["ἀκοῇ" "kumva"]
+   ["ἡμῶν;" "yacu"]],
+  17
+  [["ἄρα" "rero"]
+   ["ἡ" "[ingingo]"]
+   ["πίστις" "ukwemera"]
+   ["ἐξ" "bivuye"]
+   ["ἀκοῆς," "ku kumva"]
+   ["ἡ" "[ingingo]"]
+   ["δὲ" "ariko"]
+   ["ἀκοὴ" "ukumva"]
+   ["διὰ" "binyuze"]
+   ["ῥήματος" "ijambo"]
+   ["Χριστοῦ." "rya Kristo"]],
+  18
+  [["ἀλλὰ" "Ariko"]
+   ["λέγω," "ndabibwira"]
+   ["μὴ" "mbega"]
+   ["οὐκ" "ntibashobora kubyivanzeho ko nta"]
+   ["ἤκουσαν;" "bumvise"]
+   ["μενοῦνγε," "ndetse rero"]
+   ["εἰς" "kuri"]
+   ["πᾶσαν" "isi yose"]
+   ["τὴν" "[ingingo]"]
+   ["γῆν" "isi"]
+   ["ἐξῆλθεν" "yagiye hanze"]
+   ["ὁ" "[ingingo]"]
+   ["φθόγγος" "ijwi ryabo"]
+   ["αὐτῶν," "yabo"]
+   ["καὶ" "na"]
+   ["εἰς" "kugeza"]
+   ["τὰ" "[ingingo]"]
+   ["πέρατα" "impera"]
+   ["τῆς" "[ingingo]"]
+   ["οἰκουμένης" "isi abantu batuye"]
+   ["τὰ" "[ingingo]"]
+   ["ῥήματα" "amagambo yabo"]
+   ["αὐτῶν." "yabo"]],
+  19
+  [["ἀλλὰ" "Ariko"]
+   ["λέγω," "ndabaza"]
+   ["μὴ" "mbega"]
+   ["Ἰσραὴλ" "Isirayeli"]
+   ["οὐκ" "ntibashobora kubyivanzeho ko nta"]
+   ["ἔγνω;" "bamenye"]
+   ["πρῶτος" "ubwa mbere"]
+   ["Μωϋσῆς" "Moshe"]
+   ["λέγει," "avuga ati"]
+   ["ἐγὼ" "jyewe"]
+   ["παραζηλώσω" "ndabakangisha umuntu w'urwibutso"]
+   ["ὑμᾶς" "mwe"]
+   ["ἐπ'" "ku"]
+   ["οὐκ" "nta"]
+   ["ἔθνει," "mahanga"]
+   ["ἐπ'" "ku"]
+   ["ἔθνει" "mahanga"]
+   ["ἀσυνέτῳ" "atabushishozi"]
+   ["παροργιῶ" "ndabakurikiza umwrari"]
+   ["ὑμᾶς." "mwe"]],
+  20
+  [["Ἠσαΐας" "Yesayiya"]
+   ["δὲ" "na none"]
+   ["ἀποτολμᾷ" "agira ubwibone abwira"]
+   ["καὶ" "kandi"]
+   ["λέγει," "avuga ati"]
+   ["εὑρέθην" "nabonetse"]
+   ["τοῖς" "[ingingo]"]
+   ["ἐμὲ" "jyewe"]
+   ["μὴ" "badashaka"]
+   ["ζητοῦσιν," "abanshakisha"]
+   ["ἐμφανὴς" "igaragara"]
+   ["ἐγενόμην" "nagaragaye ndi"]
+   ["τοῖς" "[ingingo]"]
+   ["ἐμὲ" "jyewe"]
+   ["μὴ" "badabaza"]
+   ["ἐπερωτῶσιν." "bandi bunsonga iby'ukuri"]],
+  21
+  [["πρὸς" "Na none ku"]
+   ["δὲ" "ariko"]
+   ["τὸν" "[ingingo]"]
+   ["Ἰσραὴλ" "Isirayeli"]
+   ["λέγει," "avuga ati"]
+   ["ὅλην" "umunsi wose"]
+   ["τὴν" "[ingingo]"]
+   ["ἡμέραν" "umunsi"]
+   ["ἐξεπέτασα" "nagurutse"]
+   ["τὰς" "[ingingo]"]
+   ["χεῖράς" "ibiganza"]
+   ["μου" "byanjye"]
+   ["πρὸς" "ku"]
+   ["λαὸν" "ubwoko"]
+   ["ἀπειθοῦντα" "bwanka kumvira"]
+   ["καὶ" "na"]
+   ["ἀντιλέγοντα." "buca impeyanya n'ukwivugira"]]}}
